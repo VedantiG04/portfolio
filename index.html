@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vedanti Gharat - Full Stack Developer & AI Research Associate">
+    <title>Vedanti Gharat | Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main" class="skip-btn">Skip to content</a>
+    <!-- Background Shapes -->
+    <div class="bg-blob blob-purple float-1" aria-hidden="true"></div>
+    <div class="bg-blob blob-cyan float-2" aria-hidden="true"></div>
+
+    <!-- Header & Nav -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo magnetic-wrap">
+                <span class="magnetic-content text-gradient">VG.</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#career" class="nav-link">Career</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: var(--space-2);">
+                <button class="theme-toggle magnetic-wrap" id="theme-btn" aria-label="Toggle theme">
+                    <span class="magnetic-content">🔅</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero Section -->
+        <section id="hero">
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="container hero-content parallax" data-speed="0.4">
+                <p class="reveal-up" style="color: var(--accent-2); font-weight: 600; font-family: var(--font-head);">Hi, my name is</p>
+                <h1 class="hero-title reveal-up" style="transition-delay: 100ms;">Vedanti Gharat.</h1>
+                <h2 class="hero-subtitle reveal-up" style="transition-delay: 200ms;">
+                    I'm a <span id="typewriter"></span><span class="type-cursor">|</span>
+                </h2>
+                <p class="hero-desc reveal-up" style="transition-delay: 300ms;">
+                    A Full Stack Developer and AI Research Associate bridging human-centric design with AI-accelerated workflows. I specialize in building robust e-commerce solutions, dynamic interfaces, and exploring LLM integrations.
+                </p>
+                <div class="hero-buttons reveal-up" style="transition-delay: 400ms;">
+                    <a href="#projects" class="btn btn-primary magnetic-wrap">
+                        <span class="magnetic-content">View Projects</span>
+                    </a>
+                    <a href="#contact" class="btn btn-glass magnetic-wrap">
+                        <span class="magnetic-content">Contact Me</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                
+                <div class="about-layout reveal-parent">
+                    <div class="about-bio reveal-child">
+                        <p>Full Stack Developer experienced in building responsive and functional websites using HTML, CSS, JavaScript, PHP, and SQL. Skilled in e-commerce development, backend integration, and leveraging AI tools (Google Antigravity, Cursor, Lovable) for accelerated workflows. Background in AI research, LLM testing, and model evaluation</p>
+                        <p>Pursued a Bachelor of Science in Information Technology (B.Sc. IT) from Sheth N.K.T.T College, University of Mumbai, spanning from June 2022 to April 2025, maintaining a CGPA of 6.07 throughout the program.</p>
+                    </div>
+
+                    <div class="facts-grid glass reveal-child" style="padding: 40px; border-radius: 16px;">
+                        <div class="fact-card">
+                            <div class="fact-num text-gradient">5</div>
+                            <div class="fact-label">PROJECTS</div>
+                        </div>
+                        <div class="facts-divider"></div>
+                        <div class="fact-card">
+                            <div class="fact-num text-gradient">2+</div>
+                            <div class="fact-label">ROLES</div>
+                        </div>
+                        <div class="facts-divider"></div>
+                        <div class="fact-card">
+                            <div class="fact-num text-gradient">6.07</div>
+                            <div class="fact-label">CGPA</div>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Skills & Expertise</h2>
+                </div>
+                
+                <div class="skills-grid reveal-parent" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-4);">
+                    
+                    <div class="skill-category-card glass reveal-child" style="padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2);">
+                        <h3 style="font-size: var(--text-lg); color: var(--accent-1); margin-bottom: var(--space-2); border-bottom: 1px solid var(--border); padding-bottom: var(--space-1);">Programming</h3>
+                        <p style="color: var(--text-muted); font-size: var(--text-sm);">Core development languages for building robust web applications and integrating backend logic.</p>
+                        <div class="project-tags" style="display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: auto;">
+                            <span class="tag">PHP</span>
+                            <span class="tag">JavaScript (ES6+)</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category-card glass reveal-child" style="padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2);">
+                        <h3 style="font-size: var(--text-lg); color: var(--accent-1); margin-bottom: var(--space-2); border-bottom: 1px solid var(--border); padding-bottom: var(--space-1);">AI & Automations</h3>
+                        <p style="color: var(--text-muted); font-size: var(--text-sm);">Evaluating LLMs, building mini AI chatbots, and mapping out complex generative automation workflows.</p>
+                        <div class="project-tags" style="display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: auto;">
+                            <span class="tag">Claude</span>
+                            <span class="tag">Google Gemini</span>
+                            <span class="tag">n8n</span>
+                            <span class="tag">Groq</span>
+                            <span class="tag">Langchain</span>
+                            <span class="tag">Prompt Engineering</span>
+                            <span class="tag">Hugging Face</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category-card glass reveal-child" style="padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2);">
+                        <h3 style="font-size: var(--text-lg); color: var(--accent-1); margin-bottom: var(--space-2); border-bottom: 1px solid var(--border); padding-bottom: var(--space-1);">Frameworks & Data</h3>
+                        <p style="color: var(--text-muted); font-size: var(--text-sm);">Utilizing libraries for reactive UI and structured databases for reliable data management.</p>
+                        <div class="project-tags" style="display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: auto;">
+                            <span class="tag">React JS</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Excel</span>
+                            <span class="tag">JSON</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category-card glass reveal-child" style="padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2);">
+                        <h3 style="font-size: var(--text-lg); color: var(--accent-1); margin-bottom: var(--space-2); border-bottom: 1px solid var(--border); padding-bottom: var(--space-1);">Tools & Practices</h3>
+                        <p style="color: var(--text-muted); font-size: var(--text-sm);">Version control, UI design, and continuous integration methodologies.</p>
+                        <div class="project-tags" style="display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: auto;">
+                            <span class="tag">Git & GitHub</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">REST APIs</span>
+                            <span class="tag">Figma</span>
+                            <span class="tag">VS Code</span>
+                            <span class="tag">Web Scraping</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Section -->
+        <section id="career">
+            <div class="container" style="max-width: 900px;">
+                <div class="reveal-up" style="margin-bottom: var(--space-8);">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px;">
+                        <div style="height: 1px; width: 30px; background: rgba(255,255,255,0.2);"></div>
+                        <span style="color: var(--accent-1); font-weight: 600; font-size: var(--text-xs); letter-spacing: 2px;">CAREER</span>
+                        <div style="height: 1px; width: 30px; background: rgba(255,255,255,0.2);"></div>
+                    </div>
+                    <h2 style="font-size: var(--text-3xl); font-family: var(--font-head); margin-bottom: var(--space-2);">Work <span style="background: linear-gradient(90deg, var(--accent-1), var(--accent-2)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Experience</span></h2>
+                    <p style="color: var(--text-muted); font-size: 15px; max-width: 600px;">My professional journey building products and exploring AI-driven technologies.</p>
+                </div>
+
+                <div class="timeline reveal-parent" style="position: relative; padding-left: 30px;">
+                    <!-- Vertical Line -->
+                    <div style="position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, var(--accent-1), transparent);"></div>
+                    
+                    <!-- Role 1 -->
+                    <div class="timeline-item reveal-child" style="position: relative; margin-bottom: var(--space-6);">
+                        <!-- Dot -->
+                        <div style="position: absolute; left: -36px; top: 10px; width: 14px; height: 14px; border-radius: 50%; background: var(--accent-1); box-shadow: 0 0 10px var(--accent-1);"></div>
+                        
+                        <div>
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-3);">
+                                <div>
+                                    <h3 style="font-size: var(--text-lg); font-weight: 700; margin-bottom: 4px;">Full Stack Developer</h3>
+                                    <p style="color: var(--accent-1); font-weight: 600;">Good Old Delight</p>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 8px; color: var(--accent-2); font-size: var(--text-sm); font-weight: 600;">
+                                    <div style="width: 6px; height: 6px; border-radius: 50%; background: var(--accent-2);"></div>
+                                    Dec 2025 - Present
+                                </div>
+                            </div>
+                            
+                            <p style="color: var(--text-muted); font-size: var(--text-base); line-height: 1.6;">
+                                Developed responsive websites using HTML, CSS, JS, PHP & MySQL. Implemented backend logic, database integration & authentication systems. Built e-commerce modules including product listings & payment flow. Used AI tools to optimize UI/UX and accelerate development workflows. Collaborated using Git & GitHub for version control and team coordination.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Role 2 -->
+                    <div class="timeline-item reveal-child" style="position: relative;">
+                        <!-- Dot -->
+                        <div style="position: absolute; left: -36px; top: 10px; width: 14px; height: 14px; border-radius: 50%; background: var(--accent-1); box-shadow: 0 0 10px var(--accent-1);"></div>
+                        
+                        <div>
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-3);">
+                                <div>
+                                    <h3 style="font-size: var(--text-lg); font-weight: 700; margin-bottom: 4px;">AI Research & Development Associate</h3>
+                                    <p style="color: var(--accent-1); font-weight: 600;">Good Old Delight</p>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 8px; color: #d8b4fe; font-size: var(--text-sm); font-weight: 600;">
+                                    Aug 2025 - Nov 2025
+                                </div>
+                            </div>
+                            
+                            <p style="color: var(--text-muted); font-size: var(--text-base); line-height: 1.6;">
+                                Conducted LLM testing, prompt engineering, and AI tool evaluation. Analyzed and compared multiple AI models for accuracy and performance. Tested Generative AI tools for automation workflows. Prepared structured R&D reports supporting product development decisions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="reveal-up" style="margin-top: var(--space-8);">
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+                        <div style="height: 1px; width: 30px; background: rgba(255,255,255,0.2);"></div>
+                        <span style="color: var(--accent-1); font-weight: 600; font-size: var(--text-xs); letter-spacing: 2px;">CERTIFICATIONS</span>
+                        <div style="height: 1px; width: 30px; background: rgba(255,255,255,0.2);"></div>
+                    </div>
+                    
+                    <div class="glass" style="padding: var(--space-4); border-left: 3px solid var(--accent-2); background: rgba(0, 245, 255, 0.03);">
+                        <ul style="color: var(--text-muted); font-size: var(--text-base); display: flex; flex-direction: column; gap: 12px; list-style: none;">
+                            <li style="position: relative; padding-left: 16px; display: flex; align-items: center; flex-wrap: wrap; gap: 8px;">
+                                <span style="position: absolute; left: 0; top: 8px; font-size: 10px; color: var(--accent-2);">▶</span>
+                                <strong style="color: var(--text-main); font-size: 1.05rem;">Data Analytics Job Simulation (Forage)</strong>
+                                <span style="color: rgba(255,255,255,0.5);">—</span>
+                                <span>October 2025</span>
+                                <span style="color: rgba(255,255,255,0.5);">|</span>
+                                <span style="color: var(--accent-2); font-weight: 600;">Deloitte</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+
+                <div class="filter-tabs reveal-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="ai">AI</button>
+                    <button class="filter-btn" data-filter="other">Other</button>
+                </div>
+
+                <div class="projects-grid reveal-parent">
+                    <!-- Project 1 -->
+                    <article class="project-card glass reveal-child" data-category="web">
+                        <div class="project-category">Web Development</div>
+                        <h3 class="project-title">E-Commerce Website</h3>
+                        <p class="project-desc">Designed a fully functional e-commerce site with dynamic product listings, shopping cart, integrated payment gateway, and a dedicated admin panel.</p>
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">HTML/CSS</span>
+                        </div>
+                    </article>
+                    
+                    <!-- Project 2 -->
+                    <article class="project-card glass reveal-child" data-category="web">
+                        <div class="project-category">Web Development</div>
+                        <h3 class="project-title">Goods Donation Portal</h3>
+                        <p class="project-desc">A web platform enabling users to list and donate goods. Features a dynamic front-end with an SQL-based inventory management bridging donors and those in need.</p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Social Impact</span>
+                        </div>
+                    </article>
+                    
+                    <!-- Project 3 -->
+                    <article class="project-card glass reveal-child" data-category="other">
+                        <div class="project-category">Other</div>
+                        <h3 class="project-title">Results Management System</h3>
+                        <p class="project-desc">A secure academic portal allowing institutions to manage and publish student results securely with role-based access control and data encryption.</p>
+                        <div class="project-tags">
+                            <span class="tag">Security</span>
+                            <span class="tag">Database Design</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card glass reveal-child" data-category="ai">
+                        <div class="project-category">AI Integration</div>
+                        <h3 class="project-title">LLM Automation Workflow</h3>
+                        <p class="project-desc">Tested Generative AI tools and explored models like Claude and Gemini for automating manual data entry, supporting scalable product development.</p>
+                        <div class="project-tags">
+                            <span class="tag">Prompt Eng</span>
+                            <span class="tag">Langchain</span>
+                            <span class="tag">LLM Eval</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+
+                <div class="contact-content reveal-parent">
+                    <div class="contact-info reveal-child">
+                        <h3 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Let's conceptualize your next big idea.</h3>
+                        <p>I'm currently open for new opportunities. Whether you have a question, a project proposal, or just want to say hi, my inbox is always open.</p>
+                        
+                        <div style="margin-bottom: var(--space-4); display: flex; flex-direction: column; gap: 4px;">
+                            <a href="mailto:vedantigh2004@gmail.com" class="text-gradient" style="font-size: var(--text-lg); font-weight: 700; width: fit-content;">vedantigh2004@gmail.com</a>
+                            <a href="tel:+919321684085" class="text-gradient" style="font-size: var(--text-base); font-weight: 700; width: fit-content;">+91 9321684085</a>
+                            <p style="margin-top: 8px;">Thane, Maharashtra, 400606</p>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/vedanti-gharat-781828257/" target="_blank" rel="noopener noreferrer" class="social-link magnetic-wrap" aria-label="LinkedIn">
+                                <span class="magnetic-content">in</span>
+                            </a>
+                            <a href="https://github.com/VedantiG04" target="_blank" rel="noopener noreferrer" class="social-link magnetic-wrap" aria-label="GitHub">
+                                <span class="magnetic-content">GH</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal-child" onsubmit="event.preventDefault(); alert('Form interaction simulated! In a real app, wire to a backend.');">
+                        <div class="form-group">Full Name *
+                            <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">Email *
+                            <input type="email" id="email" class="form-input" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">Message *    
+                            <textarea id="message" class="form-input" placeholder="Your Message" required></textarea> 
+                        </div>
+                        <button type="submit" class="btn btn-primary magnetic-wrap" style="align-self: flex-start;">
+                            <span class="magnetic-content">Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Vedanti Deepak Gharat · Thane .</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
